@@ -75,7 +75,11 @@
 .repository-year-heading { margin: 32px 0 16px; }
 .repository-count { font-variant-numeric: tabular-nums; }
 .repository-year-heading > span:first-child { color: var(--accent); letter-spacing: .04em; font-weight: 500; }
-.youtube-channel-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+.youtube-channel-link { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 16px; border: 1px solid var(--line); background: var(--surface-alt); text-decoration: none; }
+.youtube-channel-link:hover { border-color: var(--accent); }
+.youtube-channel-avatar { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.youtube-channel-copy strong { display: block; color: var(--text); font-size: 17px; line-height: 1.5; overflow-wrap: anywhere; }
+.youtube-channel-copy > span { display: block; margin-top: 4px; font-size: 13px; }
 .video-list { border-top: 1px solid var(--accent); }
 .video-record { border-bottom: 1px solid var(--line); }
 .video-record summary { position: relative; display: grid; grid-template-columns: 152px minmax(0, 1fr) 28px; gap: 20px; align-items: center; padding: 20px 0; cursor: pointer; list-style: none; }
